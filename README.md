@@ -75,6 +75,3 @@ You can run the client application (depending on how it's implemented) or write 
 - **MySQL**: Relational database.
 - **Maven**: Build and dependency management.
 
-## 📝 License
-
-This project is open-source and available under the [MIT License](LICENSE).
